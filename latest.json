@@ -6,18 +6,18 @@
     "platform": "win32",
     "arch": "x64",
     "channel": "stable",
-    "version": "0.9.6",
+    "version": "0.9.7",
     "minimumCurrentVersion": "0.4.3",
     "upstreamVersion": "0.18.63",
-    "publishedAt": "2026-12-02T06:18:07.646Z",
-    "expiresAt": "2027-12-02T06:18:07.646Z",
-    "notes": "开放 Claude Opus 5.5、Gemini 4 Neon、Kimi K3.1 Pro 等 9 款模型并下架旧模型与重复渠道。界面升级磨砂玻璃视觉，个人用量新增缓存命中率双环仪表与画布明细。右侧合并为单层融合栏，工作台秒开并支持按周分组与画布墙去重。支持任务中途无感绑定或更换画布并自动重连，修复长任务误中断并提升缓存命中与工具稳定性。移除内部版云登录入口并全面补齐中文体验。",
+    "publishedAt": "2026-12-04T04:31:49.644Z",
+    "expiresAt": "2027-12-04T04:31:49.644Z",
+    "notes": "新聊天优先使用官方 Gemini 4 Hydrogen。官方明确不可用时，已验证的 FZY 线路可接手本轮，下一条消息重新优先官方。只分析视频或写提示词时按本轮要求作答，点名参考时读取指定卡片。修复长目录型号缺失、重复查卡和 Seedance 技能路径报错，企业 Gemini 4 Carbon 已下架。",
     "installer": {
-      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.6/WeiguangAssistant-Setup-0.9.6-x64.exe",
-      "size": 318915087,
-      "sha256": "6ab131b51a0fa64baddf77d2b5fb38adc83f57f10f3f4424c36d1ec1259da9a8",
-      "unpackedSize": 1116822641
+      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.7/WeiguangAssistant-Setup-0.9.7-x64.exe",
+      "size": 318925949,
+      "sha256": "b1f30c2e1166e3e88c25f015faee536dbc376e44326fc8cb64787e4f328ae8c7",
+      "unpackedSize": 1116851361
     }
   },
-  "signature": "+dSZeRKc+Aq7GYrFf5mDOxqzz3du0LY3mM7YJ7o1TfUxUF4tNknU/utatRUoIAVFLeZohYx9GfJV6Po3H5RaBg=="
+  "signature": "1g4vsn2PtJiDXc9H5uMbtgWrjfRGL4VETjqQUa1iiQcZi223PJH8GKgv08pkgl0j4QhtNtjHA/PfMIFO4SFlDg=="
 }
