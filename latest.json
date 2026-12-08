@@ -6,18 +6,18 @@
     "platform": "win32",
     "arch": "x64",
     "channel": "stable",
-    "version": "0.9.8",
+    "version": "0.9.9",
     "minimumCurrentVersion": "0.4.3",
     "upstreamVersion": "0.18.63",
-    "publishedAt": "2026-12-08T07:34:05.327Z",
-    "expiresAt": "2027-12-08T07:34:05.327Z",
-    "notes": "新聊天默认使用 Kimi K3.1 Pro 并置顶模型列表第一位（已手选模型保留，看片仍走 Gemini）。重新打开「操作电脑」并汉化控制栏；修好自接 MCP 工具报错与 128 工具裁剪；焕新右侧任务台、按账号隔离四画布并行秒切、交付防双传与「选本机成片」恢复，新增自动脱敏的一键复制报错。",
+    "publishedAt": "2026-12-08T18:25:00.962Z",
+    "expiresAt": "2027-12-08T18:25:00.963Z",
+    "notes": "修好首页手选模型发首条消息或续聊时被默认模型冲掉的问题，发后未确认前支持手动切模型；Gemini 4 Hydrogen 默认走更快线路并在繁忙时自动切官方，下一条自动恢复；精修画布弹层深浅外观、加载失败提示与焦点体验，升级跨游戏通用工艺与禁止 AI 水印技能，补齐会话、任务台、交付、用量与桌面稳定性修复。",
     "installer": {
-      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.8/WeiguangAssistant-Setup-0.9.8-x64.exe",
-      "size": 319182672,
-      "sha256": "e52536a889455cd87052c405e7f3ebd20725c09ccfbbef2031c6465417ebe85e",
-      "unpackedSize": 1118524884
+      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.9/WeiguangAssistant-Setup-0.9.9-x64.exe",
+      "size": 319255231,
+      "sha256": "5c903febfabec661ad99e5a73571d5e5083e4d6f1702b0dd3399e60d466f2b5c",
+      "unpackedSize": 1118747928
     }
   },
-  "signature": "SSIO82y03tJyjLlqF+omA+NBaBLfOjk6jFUwQUIu5xclB97kkTCDhSE1ymuXts+cnCZuG3giFgbtKsQL9TE0AQ=="
+  "signature": "xFIwAzEau/Szn/yQqA78VGNKTVXt//oQgur8W464+buDtbJ1Ef9cKuGv8sWwV/lulPRIMlLAgMhyJ5Ql6FhKDA=="
 }
