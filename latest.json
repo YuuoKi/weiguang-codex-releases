@@ -6,18 +6,18 @@
     "platform": "win32",
     "arch": "x64",
     "channel": "stable",
-    "version": "0.9.9",
+    "version": "0.9.10",
     "minimumCurrentVersion": "0.4.3",
     "upstreamVersion": "0.18.63",
-    "publishedAt": "2026-12-08T18:25:00.962Z",
-    "expiresAt": "2027-12-08T18:25:00.963Z",
-    "notes": "修好首页手选模型发首条消息或续聊时被默认模型冲掉的问题，发后未确认前支持手动切模型；Gemini 4 Hydrogen 默认走更快线路并在繁忙时自动切官方，下一条自动恢复；精修画布弹层深浅外观、加载失败提示与焦点体验，升级跨游戏通用工艺与禁止 AI 水印技能，补齐会话、任务台、交付、用量与桌面稳定性修复。",
+    "publishedAt": "2026-12-09T13:38:44.403Z",
+    "expiresAt": "2027-12-09T13:38:44.404Z",
+    "notes": "应急修复 0.9.9 部分旧对话点不开与渲染闪退体验：侧栏会话右键新增「复制」子菜单（复制对话链接、复制为 Markdown、复制工作目录、复制诊断信息），不点开卡死会话也能导出并在新对话用内置工具接续上下文；同一对话连续崩溃 2 次自动退回项目首页并待遮罩退场提示，2 分钟反复崩溃弹中文提示并记录脱敏黑盒日志；同步合入坏工作区路由兜底、404 重试退避、历史模型静默校验及启动脚本初始化阻断根治。",
     "installer": {
-      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.9/WeiguangAssistant-Setup-0.9.9-x64.exe",
-      "size": 319255231,
-      "sha256": "5c903febfabec661ad99e5a73571d5e5083e4d6f1702b0dd3399e60d466f2b5c",
-      "unpackedSize": 1118747928
+      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.10/WeiguangAssistant-Setup-0.9.10-x64.exe",
+      "size": 319300630,
+      "sha256": "be5587218c14afc15a982e5e849dc372e7e59f4d9640a5de94b7813713c5b2ef",
+      "unpackedSize": 1118835297
     }
   },
-  "signature": "xFIwAzEau/Szn/yQqA78VGNKTVXt//oQgur8W464+buDtbJ1Ef9cKuGv8sWwV/lulPRIMlLAgMhyJ5Ql6FhKDA=="
+  "signature": "wKqF0o+lnUekp8AE/PPdPfaE8EXTdxRslyBZF9AQPhR7PstWu6uLC9oLRFa5V9caTW+lPxc8Yc7LZ3ewYvL9Bg=="
 }
