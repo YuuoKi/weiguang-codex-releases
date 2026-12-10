@@ -6,18 +6,18 @@
     "platform": "win32",
     "arch": "x64",
     "channel": "stable",
-    "version": "0.9.10",
+    "version": "0.9.11",
     "minimumCurrentVersion": "0.4.3",
     "upstreamVersion": "0.18.63",
-    "publishedAt": "2026-12-09T13:38:44.403Z",
-    "expiresAt": "2027-12-09T13:38:44.404Z",
-    "notes": "应急修复 0.9.9 部分旧对话点不开与渲染闪退体验：侧栏会话右键新增「复制」子菜单（复制对话链接、复制为 Markdown、复制工作目录、复制诊断信息），不点开卡死会话也能导出并在新对话用内置工具接续上下文；同一对话连续崩溃 2 次自动退回项目首页并待遮罩退场提示，2 分钟反复崩溃弹中文提示并记录脱敏黑盒日志；同步合入坏工作区路由兜底、404 重试退避、历史模型静默校验及启动脚本初始化阻断根治。",
+    "publishedAt": "2026-12-10T08:19:30.988Z",
+    "expiresAt": "2027-12-10T08:19:30.988Z",
+    "notes": "全面提升稳定性与多任务创作体验：修复命令执行卡死、首页新对话误报未发出与双草稿、长回复半截重流及假死卡顿问题，清零全包残留英文与底栏叠压；扩大模型单次输出上限并补齐主备自动切换与断流无重复扣费自动续跑；支持四画布后台静默并行、周需求多选并行与自由文本批量派单，新增离屏内置浏览器、操作电脑自动排队与任务台顺滑切页动效。",
     "installer": {
-      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.10/WeiguangAssistant-Setup-0.9.10-x64.exe",
-      "size": 319300630,
-      "sha256": "be5587218c14afc15a982e5e849dc372e7e59f4d9640a5de94b7813713c5b2ef",
-      "unpackedSize": 1118835297
+      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.11/WeiguangAssistant-Setup-0.9.11-x64.exe",
+      "size": 319404921,
+      "sha256": "7e7976a050710d518ee50376721875a1491c226aa1fee406972ee8a9b4e6c3e2",
+      "unpackedSize": 1118981020
     }
   },
-  "signature": "wKqF0o+lnUekp8AE/PPdPfaE8EXTdxRslyBZF9AQPhR7PstWu6uLC9oLRFa5V9caTW+lPxc8Yc7LZ3ewYvL9Bg=="
+  "signature": "TwpdwMAB6oCLo5+3+zDVBLJlMpTYjxz5Fy6OUQWkWDXrSufVn9QkIlBjERbuAuNEgHso/BUvZuC7ir+3755ADQ=="
 }
