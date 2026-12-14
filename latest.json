@@ -6,18 +6,18 @@
     "platform": "win32",
     "arch": "x64",
     "channel": "stable",
-    "version": "0.9.11",
+    "version": "0.9.12",
     "minimumCurrentVersion": "0.4.3",
     "upstreamVersion": "0.18.63",
-    "publishedAt": "2026-12-10T08:19:30.988Z",
-    "expiresAt": "2027-12-10T08:19:30.988Z",
-    "notes": "全面提升稳定性与多任务创作体验：修复命令执行卡死、首页新对话误报未发出与双草稿、长回复半截重流及假死卡顿问题，清零全包残留英文与底栏叠压；扩大模型单次输出上限并补齐主备自动切换与断流无重复扣费自动续跑；支持四画布后台静默并行、周需求多选并行与自由文本批量派单，新增离屏内置浏览器、操作电脑自动排队与任务台顺滑切页动效。",
+    "publishedAt": "2026-12-14T20:11:08.851Z",
+    "expiresAt": "2027-12-14T20:11:08.851Z",
+    "notes": "新增创作分步确认与限制优先保护，并根治后台追问落盘报错与长署名工具调用拦截：默认保持「自动创作」零打扰，按需一键切换「分步确认」或听从「先聊方案 / 先出样图确认后再做视频」等口头限制，支持方向、样图、样片三停点确认卡与加密单次授权双围栏；修复后台画布任务追问落盘 EventV2 500 报错并新增只读「查原任务」恢复；兼容 Gemini 4 超长思考署名调用 ID 并在样图就绪后自动归位选图确认。",
     "installer": {
-      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.11/WeiguangAssistant-Setup-0.9.11-x64.exe",
-      "size": 319404921,
-      "sha256": "7e7976a050710d518ee50376721875a1491c226aa1fee406972ee8a9b4e6c3e2",
-      "unpackedSize": 1118981020
+      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.12/WeiguangAssistant-Setup-0.9.12-x64.exe",
+      "size": 319562988,
+      "sha256": "43d699ae3f7c43b9208e0874456193d3aebc28bfb9e935f1c735093ad5bbb645",
+      "unpackedSize": 1119540066
     }
   },
-  "signature": "TwpdwMAB6oCLo5+3+zDVBLJlMpTYjxz5Fy6OUQWkWDXrSufVn9QkIlBjERbuAuNEgHso/BUvZuC7ir+3755ADQ=="
+  "signature": "DIJTmZYlDLuKLldGF5t0y+j9+4YXu99SVAndRhwJ7JU6EG1gdMwV23r0Y21n4VEl6ZCflvR6wE33b6Y1tTFzCg=="
 }
