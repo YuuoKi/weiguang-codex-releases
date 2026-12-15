@@ -6,18 +6,18 @@
     "platform": "win32",
     "arch": "x64",
     "channel": "stable",
-    "version": "0.9.12",
+    "version": "0.9.13",
     "minimumCurrentVersion": "0.4.3",
     "upstreamVersion": "0.18.63",
-    "publishedAt": "2026-12-14T20:11:08.851Z",
-    "expiresAt": "2027-12-14T20:11:08.851Z",
-    "notes": "新增创作分步确认与限制优先保护，并根治后台追问落盘报错与长署名工具调用拦截：默认保持「自动创作」零打扰，按需一键切换「分步确认」或听从「先聊方案 / 先出样图确认后再做视频」等口头限制，支持方向、样图、样片三停点确认卡与加密单次授权双围栏；修复后台画布任务追问落盘 EventV2 500 报错并新增只读「查原任务」恢复；兼容 Gemini 4 超长思考署名调用 ID 并在样图就绪后自动归位选图确认。",
+    "publishedAt": "2026-12-15T07:19:07.152Z",
+    "expiresAt": "2027-12-15T07:19:07.153Z",
+    "notes": "完善创作共创意图判断、多任务隔离与确认卡预览体验，并完成微光基座 GPT-6.3 Astra（gpt-6.3-astra）全链路适配与长程稳定性加固：默认保持自动创作并准确遵守先出图后选片、只聊方向或只写分镜、局部改稿保留已定条件等自然表达；隔离新旧任务的产物、预留额度与历史状态；改版样图、首尾帧、改图、样片重做与扩量确认卡；全面适配 GPT-6.3 Astra Responses 五档思考、105 万上下文与 11 分钟深想 SSE 心跳保护。",
     "installer": {
-      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.12/WeiguangAssistant-Setup-0.9.12-x64.exe",
-      "size": 319562988,
-      "sha256": "43d699ae3f7c43b9208e0874456193d3aebc28bfb9e935f1c735093ad5bbb645",
-      "unpackedSize": 1119540066
+      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.13/WeiguangAssistant-Setup-0.9.13-x64.exe",
+      "size": 319603804,
+      "sha256": "dc32584f79404b2ba73851b8609ae1505ed1b887918423c5137c13dad00fc88f",
+      "unpackedSize": 1119650895
     }
   },
-  "signature": "DIJTmZYlDLuKLldGF5t0y+j9+4YXu99SVAndRhwJ7JU6EG1gdMwV23r0Y21n4VEl6ZCflvR6wE33b6Y1tTFzCg=="
+  "signature": "k8yvsBkfCEANrJuFTd+q8aNyMPyc8Et4J8kh+I6Li9FWi7fJSdM0mqS4PaHe4cuH3DJBNP8N9goCM+fH0ftqDg=="
 }
