@@ -6,18 +6,18 @@
     "platform": "win32",
     "arch": "x64",
     "channel": "stable",
-    "version": "0.9.13",
+    "version": "0.9.15",
     "minimumCurrentVersion": "0.4.3",
     "upstreamVersion": "0.18.63",
-    "publishedAt": "2026-12-15T07:19:07.152Z",
-    "expiresAt": "2027-12-15T07:19:07.153Z",
-    "notes": "完善创作共创意图判断、多任务隔离与确认卡预览体验，并完成微光基座 GPT-6.3 Astra（gpt-6.3-astra）全链路适配与长程稳定性加固：默认保持自动创作并准确遵守先出图后选片、只聊方向或只写分镜、局部改稿保留已定条件等自然表达；隔离新旧任务的产物、预留额度与历史状态；改版样图、首尾帧、改图、样片重做与扩量确认卡；全面适配 GPT-6.3 Astra Responses 五档思考、105 万上下文与 11 分钟深想 SSE 心跳保护。",
+    "publishedAt": "2026-12-16T01:59:00.756Z",
+    "expiresAt": "2027-12-16T01:59:00.756Z",
+    "notes": "自动创作减少重复确认。分步确认后可以继续交流，已完成的镜头保留，失败的卡可以按原方案重试。修复手动接管后重启仍可能写入画布的问题，改进附件读取和画布状态提示。",
     "installer": {
-      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.13/WeiguangAssistant-Setup-0.9.13-x64.exe",
-      "size": 319603804,
-      "sha256": "dc32584f79404b2ba73851b8609ae1505ed1b887918423c5137c13dad00fc88f",
-      "unpackedSize": 1119650895
+      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.15/WeiguangAssistant-Setup-0.9.15-x64.exe",
+      "size": 319666160,
+      "sha256": "a1871a289e6b77b45071580cb4dc3cb90ee0196b389f73a3c0acfd43b237cf05",
+      "unpackedSize": 1119993778
     }
   },
-  "signature": "k8yvsBkfCEANrJuFTd+q8aNyMPyc8Et4J8kh+I6Li9FWi7fJSdM0mqS4PaHe4cuH3DJBNP8N9goCM+fH0ftqDg=="
+  "signature": "FAFWHbM3inAeDhyk4kHB4BWGn0Vl3jMezqObAFYCoHYM9kyZPi77utECNCb+BcwiZKtjI7omiOSXeH17HDm/Bg=="
 }
