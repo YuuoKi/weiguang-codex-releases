@@ -6,18 +6,18 @@
     "platform": "win32",
     "arch": "x64",
     "channel": "stable",
-    "version": "0.9.16",
+    "version": "0.9.17",
     "minimumCurrentVersion": "0.4.3",
     "upstreamVersion": "0.18.63",
-    "publishedAt": "2026-12-16T14:37:47.794Z",
-    "expiresAt": "2027-12-16T14:37:47.794Z",
-    "notes": "分步方案可以连续改，两张关联图可以一起确认。先聊、只查或别重跑时，生成前会再问一次。贴画布链接时可说明是参考还是目标。等待中继续聊天，生成完成后会补发结果。连接画布时会区分超时、代理、域名和证书异常，复制报错会附上连接诊断。",
+    "publishedAt": "2026-12-16T19:34:28.948Z",
+    "expiresAt": "2027-12-16T19:34:28.949Z",
+    "notes": "短提示词核对画幅和时长，按需读取个人经验。做系列图时每张单独写要求，看完参考图也能接着检查这轮的成图。Seedream 5.5 支持把透明底写进生成参数，画布扩展可按需使用抠图和放大。要求确认费用时按卡片参数报价，普通问答不能替代本人确认。",
     "installer": {
-      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.16/WeiguangAssistant-Setup-0.9.16-x64.exe",
-      "size": 319697989,
-      "sha256": "f777dac1cd48dba927e56f347b6a1af1ec9d278cf858d3f07a7aa44b39724cff",
-      "unpackedSize": 1120192477
+      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.17/WeiguangAssistant-Setup-0.9.17-x64.exe",
+      "size": 319701030,
+      "sha256": "80dbc2043d3e151bf0b27bd3a986a6b25be87516e31dbd5e3700366ece9b97b4",
+      "unpackedSize": 1120203698
     }
   },
-  "signature": "6Q5eVrdRadamBRDqm05m9PBWWXx6ahowm+1eqjE+JAl0GLuDQ1SADdBmRNw8PvbyYQQogWGdnF+cam6+4ePoAg=="
+  "signature": "NyfVnlQiqTdUaz+MVWhIYtink2VSWq2xxtRtXK9PTOQUUB86PH7gSdsWnV0u9i3k+cLB4Bcru/HJnasUvspZDQ=="
 }
