@@ -6,18 +6,18 @@
     "platform": "win32",
     "arch": "x64",
     "channel": "stable",
-    "version": "0.9.18",
+    "version": "0.9.19",
     "minimumCurrentVersion": "0.4.3",
     "upstreamVersion": "0.18.63",
-    "publishedAt": "2026-12-18T03:37:54.604Z",
-    "expiresAt": "2027-12-18T03:37:54.604Z",
-    "notes": "在画布上做分镜时，可以先出图，选好再做视频。指定首帧会保留选图，竖屏视频生成时为成品留出位置。首次写入后再显示画布，手动关掉后可按要求重开。批量生成会分别核对成功和失败的任务。减少了启动时的后台进程。",
+    "publishedAt": "2026-12-19T09:46:30.327Z",
+    "expiresAt": "2027-12-19T09:46:30.327Z",
+    "notes": "在画布里问价格、说“继续”，或把视频留给自己做时，助手会保留你的决定。拒绝生成后补填型号、确认后改数量，都要重新确认。切换聊天时，旧画布不会再把你拉回去。量子上传进度按整批统计，部分完成和需要处理的任务分开显示。修复了用量缓存、日额度提示和暂停后恢复更新的问题。",
     "installer": {
-      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.18/WeiguangAssistant-Setup-0.9.18-x64.exe",
-      "size": 319715297,
-      "sha256": "e1f435cec8a7a9907c31a0a5eda519652727e155466eb8417d3dc4a30d9c89f4",
-      "unpackedSize": 1120279454
+      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.19/WeiguangAssistant-Setup-0.9.19-x64.exe",
+      "size": 319715004,
+      "sha256": "3906e9201b1f58a0336585f89a555f06c89b8dc95664e2bdda0df5173635123c",
+      "unpackedSize": 1120287134
     }
   },
-  "signature": "cV4SPFIeR+iEUJ25M2o2TN2rElqyoQP1lH8wRgH4igYQLJse3TiZQ+RZfrWkVG0iVo9laz4lPfHx68CJIEYDBA=="
+  "signature": "RxPnOIuoEZAIViaFVAsGoAwiR2LenIHn86mizb3R0Sod0RYh+dN1nPCTTi77UeOGeMX21CfrR4rSgn8rJiHpDA=="
 }
