@@ -6,18 +6,18 @@
     "platform": "win32",
     "arch": "x64",
     "channel": "stable",
-    "version": "0.9.19",
+    "version": "0.9.20",
     "minimumCurrentVersion": "0.4.3",
     "upstreamVersion": "0.18.63",
-    "publishedAt": "2026-12-19T09:46:30.327Z",
-    "expiresAt": "2027-12-19T09:46:30.327Z",
-    "notes": "在画布里问价格、说“继续”，或把视频留给自己做时，助手会保留你的决定。拒绝生成后补填型号、确认后改数量，都要重新确认。切换聊天时，旧画布不会再把你拉回去。量子上传进度按整批统计，部分完成和需要处理的任务分开显示。修复了用量缓存、日额度提示和暂停后恢复更新的问题。",
+    "publishedAt": "2026-12-22T08:24:58.449Z",
+    "expiresAt": "2027-12-22T08:24:58.449Z",
+    "notes": "任务台新增“我的偏好”。有匹配建议时，可以逐条确认、编辑或撤回，确认后才会用于当前产品的创作。连续出图和接着做视频时，助手会保留你明确留给自己的决定。修复了首尾帧互换漏检、任务完成后仍显示生成中，以及偶尔找错工具的问题。单独出图时会按需加载部分画布工具。",
     "installer": {
-      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.19/WeiguangAssistant-Setup-0.9.19-x64.exe",
-      "size": 319715004,
-      "sha256": "3906e9201b1f58a0336585f89a555f06c89b8dc95664e2bdda0df5173635123c",
-      "unpackedSize": 1120287134
+      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.20/WeiguangAssistant-Setup-0.9.20-x64.exe",
+      "size": 319722094,
+      "sha256": "8934bb7714b1f0f3894707bb33d46623415ea9e1a35ccbc8a9a39957c238aefe",
+      "unpackedSize": 1120318852
     }
   },
-  "signature": "RxPnOIuoEZAIViaFVAsGoAwiR2LenIHn86mizb3R0Sod0RYh+dN1nPCTTi77UeOGeMX21CfrR4rSgn8rJiHpDA=="
+  "signature": "hE/FcqTHPfHLLJmPyg4yBfofRffywGebOwe4hOdg7qhlqvOwamVoKuCrSt7r3exjyi9VhxVwYZB40RIV9lMqDA=="
 }
