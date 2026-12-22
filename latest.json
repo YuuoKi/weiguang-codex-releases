@@ -6,18 +6,18 @@
     "platform": "win32",
     "arch": "x64",
     "channel": "stable",
-    "version": "0.9.20",
+    "version": "0.9.21",
     "minimumCurrentVersion": "0.4.3",
     "upstreamVersion": "0.18.63",
-    "publishedAt": "2026-12-22T08:24:58.449Z",
-    "expiresAt": "2027-12-22T08:24:58.449Z",
-    "notes": "任务台新增“我的偏好”。有匹配建议时，可以逐条确认、编辑或撤回，确认后才会用于当前产品的创作。连续出图和接着做视频时，助手会保留你明确留给自己的决定。修复了首尾帧互换漏检、任务完成后仍显示生成中，以及偶尔找错工具的问题。单独出图时会按需加载部分画布工具。",
+    "publishedAt": "2026-12-22T16:41:55.428Z",
+    "expiresAt": "2027-12-22T16:41:55.428Z",
+    "notes": "新版下载好后，标题栏会提醒你。可以做完手头的事再点更新，也可以留到下次打开时安装。暂停自动更新后，已下载的版本仍可手动安装。重新验证同一把 Key 时，账号和可用模型没变就不重启。换 Key 前会先确认，有画布修改没同步时可以返回处理。",
     "installer": {
-      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.20/WeiguangAssistant-Setup-0.9.20-x64.exe",
-      "size": 319722094,
-      "sha256": "8934bb7714b1f0f3894707bb33d46623415ea9e1a35ccbc8a9a39957c238aefe",
-      "unpackedSize": 1120318852
+      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.21/WeiguangAssistant-Setup-0.9.21-x64.exe",
+      "size": 319728507,
+      "sha256": "8e89d223108b6ab0f683a8b9940000994213c775ef05e21759acaf8b5663a20e",
+      "unpackedSize": 1120382004
     }
   },
-  "signature": "hE/FcqTHPfHLLJmPyg4yBfofRffywGebOwe4hOdg7qhlqvOwamVoKuCrSt7r3exjyi9VhxVwYZB40RIV9lMqDA=="
+  "signature": "rTkNCq2wYLE7IP3tTs/RF44wUfSweNzSN3+YACs/9jZ16JBLqQmlH7C9qptzRS+ekvnKWkaeu7RXD4fkv/q9Bg=="
 }
