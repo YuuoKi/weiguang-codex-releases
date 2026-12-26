@@ -6,18 +6,18 @@
     "platform": "win32",
     "arch": "x64",
     "channel": "stable",
-    "version": "0.9.22",
+    "version": "0.9.23",
     "minimumCurrentVersion": "0.4.3",
     "upstreamVersion": "0.18.63",
-    "publishedAt": "2026-12-24T18:37:24.574Z",
-    "expiresAt": "2027-12-24T18:37:24.574Z",
-    "notes": "微光会在空闲时分批清理旧版本，保留最近一次安装前的程序。修复部分旧画布项目一直提示忙碌、无法更新的问题。上传或提交任务时，请等提交完成再更新。窗口最小化后，暂停部分后台查询。",
+    "publishedAt": "2026-12-26T10:17:11.659Z",
+    "expiresAt": "2027-12-26T10:17:11.659Z",
+    "notes": "支持 Claude Opus 5.6。改进长聊天整理后的恢复，修复安装中断和查素材时误建卡的问题。",
     "installer": {
-      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.22/WeiguangAssistant-Setup-0.9.22-x64.exe",
-      "size": 320088686,
-      "sha256": "172937ea1f53bda5c783de39fdab59d5f5ba9c5475eb1d51e016272b2c97b103",
-      "unpackedSize": 1120396572
+      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.23/WeiguangAssistant-Setup-0.9.23-x64.exe",
+      "size": 320105805,
+      "sha256": "8ce226a1349fded023860b504486d9ce0f3f67f662cd638c978a19cdc3c5e76c",
+      "unpackedSize": 1120438724
     }
   },
-  "signature": "TCSGh12QN0gcs5/Axxgl3q/aAZXneUxebSM0vYOFF4Lq9JiFSs3Y1MUk5NvxCHaIs4M932gL4XreI2ebSnP4Bg=="
+  "signature": "FMkquY8shTR4e7i6t0Qcsr6VTTr83nzYZb7YyIL1SdRY0dwo0/3CKBkgADg3tjr776C6zEZXdhEsAPLZ5cVjDg=="
 }
