@@ -6,18 +6,18 @@
     "platform": "win32",
     "arch": "x64",
     "channel": "stable",
-    "version": "0.9.23",
+    "version": "0.9.24",
     "minimumCurrentVersion": "0.4.3",
     "upstreamVersion": "0.18.63",
-    "publishedAt": "2026-12-26T10:17:11.659Z",
-    "expiresAt": "2027-12-26T10:17:11.659Z",
-    "notes": "支持 Claude Opus 5.6。改进长聊天整理后的恢复，修复安装中断和查素材时误建卡的问题。",
+    "publishedAt": "2026-12-30T03:46:46.869Z",
+    "expiresAt": "2027-12-30T03:46:46.869Z",
+    "notes": "支持从团队素材库选图，放到画布上作为生成参考。改进分镜选稿和手改稿保留，支持导出画布原件。使用参考图时，实际消耗可能高于预估积分。",
     "installer": {
-      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.23/WeiguangAssistant-Setup-0.9.23-x64.exe",
-      "size": 320105805,
-      "sha256": "8ce226a1349fded023860b504486d9ce0f3f67f662cd638c978a19cdc3c5e76c",
-      "unpackedSize": 1120438724
+      "url": "https://github.com/YuuoKi/weiguang-codex-releases/releases/download/v0.9.24/WeiguangAssistant-Setup-0.9.24-x64.exe",
+      "size": 317691028,
+      "sha256": "fb09aa04719454d8e2e8dee43222c43120b4ad378e549f2e9452af03fb4faa7a",
+      "unpackedSize": 1117545106
     }
   },
-  "signature": "FMkquY8shTR4e7i6t0Qcsr6VTTr83nzYZb7YyIL1SdRY0dwo0/3CKBkgADg3tjr776C6zEZXdhEsAPLZ5cVjDg=="
+  "signature": "S6kHgaPIkV4Jjb3WSiWd+UTqgS4Kcnx8lUfEnpi+BpNJQ8WN638yHubZZ7FjANyZqZ93MBYb91hVsmR0VnZjCA=="
 }
